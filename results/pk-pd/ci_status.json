@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "mode": "fig3-full",
+  "matlab_version": "26.2.0.3468271 (R2026b) Update 2",
+  "commit": "",
+  "run_id": "",
+  "mesh_step_h": 0.5,
+  "model_count": 9,
+  "point_count": 184,
+  "elapsed_seconds": 173.892516
+}
