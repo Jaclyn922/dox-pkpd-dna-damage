@@ -40,7 +40,7 @@ optimized inside the objective for each set of shared parameters. Error: SSE of
 
 ## How to run
 
-In MATLAB (R2024b was used; base MATLAB only, no toolboxes):
+In MATLAB (R2026b on MATLAB Online was used; base MATLAB only, no toolboxes):
 
 ```matlab
 cd part1_pkpd
@@ -51,7 +51,7 @@ run_fig3_pkpd            % full mode, about 2-3 minutes
 
 Outputs:
 - `results/pk-pd/`: `summary.csv` (SSE of each model), `parameters.csv` (all estimates), `bounds.csv`,
-  `residuals.csv`, `curves.csv`, `regrowth.csv`, `platform.csv`, k_BF profiles, starting-point records, `run.log`
+  `residuals.csv`, `curves.csv`, `regrowth.csv`, `platform.csv`, k_BF profiles, starting-point records, `run.log`, `run_status.json`
 
 Then, from the repository root:
 

@@ -65,8 +65,8 @@ def load_part1_params(path=PART1_PARAMS, model="dynamic_hill"):
     """Part 1's best-fit parameters (MATLAB output, columns: model, parameter, estimate)."""
     if not os.path.exists(path):
         raise FileNotFoundError(
-            f"{path} not found. Run Part 1 first and place its parameters.csv "
-            "(reports/fig3_184/full/parameters.csv in the Part 1 code) in results/pk-pd/.")
+            f"{path} not found. Run Part 1 first: in MATLAB, cd part1_pkpd and run run_fig3_pkpd "
+            "(it writes results/pk-pd/parameters.csv).")
     par = pd.read_csv(path)
     return par[par.model == model].set_index("parameter").estimate
 

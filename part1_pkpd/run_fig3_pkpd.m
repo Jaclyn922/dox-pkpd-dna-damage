@@ -14,8 +14,7 @@ diary(fullfile(out,'run.log'));
 logCleanup=onCleanup(@() diary('off')); %#ok<NASGU>
 rng(42,'twister');
 clock=tic;
-status=struct('status','running','mode',mode,'matlab_version',version, ...
-    'commit',getenv('GITHUB_SHA'),'run_id',getenv('GITHUB_RUN_ID'),'mesh_step_h',0.5);
+status=struct('status','running','mode',mode,'matlab_version',version,'mesh_step_h',0.5);
 writeStatus(out,status);
 try
     data=readtable(fullfile(repo,'data','observations.csv'),'TextType','string');
@@ -223,7 +222,7 @@ names=arrayfun(@(x) ['theta_',x],'a':'i','UniformOutput',false);
 end
 
 function writeStatus(out,status)
-fid=fopen(fullfile(out,'ci_status.json'),'w');
+fid=fopen(fullfile(out,'run_status.json'),'w');
 assert(fid>=0);
 guard=onCleanup(@() fclose(fid)); %#ok<NASGU>
 fprintf(fid,'%s\n',jsonencode(status,'PrettyPrint',true));
